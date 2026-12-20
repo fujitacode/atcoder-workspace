@@ -7,5 +7,12 @@ edition = "2024"
 # examples/   … 過去問・復習。直下に .rs を置くだけで認識される
 #               (cargo run --example <ファイル名>  例: cargo run --example abc_a01)
 
+# バージョンは AtCoder ジャッジ (2025-10 言語アップデート, rustc 1.89.0) に合わせて固定
 [dependencies]
-proconio = { version = "0.5", features = ["derive"] }
+proconio = { version = "=0.5.0", features = ["derive"] }
+ac-library-rs = "=0.2.0"
+itertools = "=0.14.0"
+superslice = "=1.0.0"
+rustc-hash = "=2.1.1"
+num-integer = "=0.1.46"
+ordered-float = "=5.0.0"

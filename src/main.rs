@@ -1,5 +1,4 @@
-#[allow(unused_imports)]
-use proconio::{input, marker::{Chars, Usize1}};
+use proconio::input;
 
 fn main() {
     input! {
